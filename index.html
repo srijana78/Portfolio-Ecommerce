@@ -7,25 +7,90 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="card">
-    <img src="photo.jpg" alt="Photo of Srijana Bhakri">
-    <h1>Srijana Bhakri</h1>
-    <p class="role">BSc CSIT Student | Aspiring Software Developer</p>
+  <main>
+    <button id="themeBtn" type="button" aria-label="Switch theme">🌙</button>
 
-    <h2>About Me</h2>
-    <p>I am a CSIT student at Mahendra Multiple Campus, Nepal. I enjoy web
-       development and I am currently learning the MERN stack.</p>
+    <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 
-    <h2>Skills</h2>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>React</li>
-    </ul>
+    <header>
+      <img src="profile1.jpeg" alt="Photo of Srijana Bhakri">
+      <h1>Srijana Bhakri</h1>
+      <p class="title">BSc CSIT Student | Tech Enthusiast | Aspiring Software Developer</p>
+      <p>Nepal</p>
+      <a class="btn" href="https://e-ward-sifarish-system.vercel.app/" target="_blank" rel="noopener">See my live project</a>
+    </header>
 
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a tech enthusiast who enjoys turning ideas into working web applications. I like exploring how things work, from the button on a screen to the data in the database.</p>
+    </section>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>To begin my career as a software development intern, apply my web development skills to real projects and keep learning from an experienced team.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <h3>Frontend</h3>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul>
+      <h3>Currently learning</h3>
+      <ul class="tags"><li>MongoDB</li><li>Express.js</li><li>Node.js</li></ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="featured">
+        <h3>E-Ward Sifarish System <span class="live">Live</span></h3>
+        <p>A government-to-citizen web app that takes ward recommendation requests online.</p>
+        <details>
+          <summary>How it works</summary>
+          <ol>
+            <li>A citizen applies online.</li>
+            <li>Ward staff check the application.</li>
+            <li>The Ward Chairperson approves or rejects it.</li>
+            <li>A PDF certificate with a QR code is generated.</li>
+          </ol>
+        </details>
+        <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul>
+        <a class="btn" href="https://e-ward-sifarish-system.vercel.app/" target="_blank" rel="noopener">Visit site</a>
+      </article>
+      <div class="cards">
+        <article>
+          <h3>Futsal Booking System</h3>
+          <p>A web application for booking futsal courts, being built with the MERN stack.</p>
+        </article>
+        <article>
+          <h3>Kalakriti Online Store</h3>
+          <p>An e-commerce project for Nepali handmade products, with a shop page and an admin panel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>BSc CSIT</strong>, Mahendra Multiple Campus</p>
+      <p><strong>+2</strong>, St. Thomas Secondary School</p>
+      <p><strong>School</strong>, GMD Modern Public High School, Jumla</p>
+    </section>
+
+    <section>
+      <h2>Interests</h2>
+      <ul class="tags"><li>Web development</li><li>Guitar</li><li>Singing</li><li>Dancing</li><li>Football</li></ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+    </section>
   </main>
+
+  <script>
+    const button = document.getElementById("themeBtn");
+    button.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark");
+      button.textContent = isDark ? "☀️" : "🌙";
+    });
+  </script>
 </body>
 </html>
